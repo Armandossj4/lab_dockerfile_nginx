@@ -1,13 +1,87 @@
-      <!DOCTYPE html>
-<html>
-<head>
-  <title>your_name_here Nginx Website</title>
-</head>
-<body>
-  <h1>Welcome to ____your_name_here____ Nginx Website</h1>
 
-  <img src="image01.png" alt="Picture 1">
-  <img src="image02.png" alt="Picture 2">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Armando - Samurai Nginx Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+
+            /* Fondo */
+            background-image:
+                linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)),
+                url('samurai-background.jpg');
+
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: rgba(120, 0, 0, 0.85);
+            padding: 25px;
+            border-bottom: 3px solid gold;
+        }
+
+        h1 {
+            color: #FFD700;
+            font-size: 36px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #eeeeee;
+        }
+
+        .gallery {
+            margin-top: 50px;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            margin: 15px;
+            border: 4px solid #b30000;
+            border-radius: 12px;
+            box-shadow: 0 0 15px black;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 15px;
+            background-color: rgba(0,0,0,0.8);
+            color: gold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Armando Nginx Website</h1>
+        <p>⚔️ The Way of the Samurai ⚔️</p>
+    </header>
+
+    <div class="gallery">
+        <h2>Samurai Gallery</h2>
+
+        <img src="image01.png" alt="Samurai Warrior">
+
+        <img src="image02.png" alt="Samurai Sword">
+    </div>
+
+    <footer>
+        <p>Created by Armando | Powered by Nginx</p>
+    </footer>
+
 </body>
 </html>
-
